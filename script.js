@@ -21,7 +21,33 @@ function updateLiveClock() {
     };
     const clockElement = document.getElementById('live-clock');
     if (clockElement) {
-        clockElement.textContent = now.toLocaleDateString('en-US', options);
+        const clockTimeElement = clockElement.querySelector('.clock-time');
+        if (clockTimeElement) {
+            clockTimeElement.textContent = now.toLocaleDateString('en-US', options);
+        } else {
+            clockElement.textContent = now.toLocaleDateString('en-US', options);
+        }
+    }
+}
+
+// Hero CTA button functions
+function scrollToAssessment() {
+    const assessmentSection = document.querySelector('.section-4');
+    if (assessmentSection) {
+        assessmentSection.scrollIntoView({ 
+            behavior: 'smooth',
+            block: 'start'
+        });
+    }
+}
+
+function scrollToLearnMore() {
+    const learnMoreSection = document.querySelector('.section-2');
+    if (learnMoreSection) {
+        learnMoreSection.scrollIntoView({ 
+            behavior: 'smooth',
+            block: 'start'
+        });
     }
 }
 

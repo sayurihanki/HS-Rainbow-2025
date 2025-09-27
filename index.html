@@ -32,35 +32,68 @@
                 <div class="iridescent-shape shape-2"></div>
                 <div class="section-content">
                     <div class="grid-pattern"></div>
-                    <h1 class="section-title text-reveal">IRIDESCENT<br>SPIRITUAL<br>ASSESSMENT</h1>
-                    <p class="section-text text-reveal fade-in-left">
-                        A comprehensive evaluation system for spiritual growth and self-reflection, 
-                        designed to help individuals understand their spiritual journey and areas for development.
-                    </p>
-                    <div class="live-clock text-reveal fade-in-right" id="live-clock">
-                        Loading...
-                    </div>
                     
-                    <!-- Floating decorative elements -->
-                    <div style="position: absolute; bottom: 20px; left: 20px; opacity: 0.6;">
-                        <div style="display: flex; flex-direction: column; gap: 4px;">
-                            <div style="width: 60px; height: 2px; background: var(--gradient-iridescent-1);"></div>
-                            <div style="display: flex; gap: 4px;">
-                                <div style="width: 28px; height: 2px; background: var(--gradient-iridescent-2);"></div>
-                                <div style="width: 28px; height: 2px; background: var(--gradient-iridescent-3);"></div>
+                    <!-- Main Hero Content -->
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="badge-icon">✨</span>
+                            <span class="badge-text">Spiritual Assessment Tool</span>
+                        </div>
+                        
+                        <h1 class="hero-title text-reveal">
+                            <span class="title-line">Spiritual Wellness</span>
+                            <span class="title-line">Diagnosis</span>
+                        </h1>
+                        
+                        <p class="hero-subtitle text-reveal fade-in-left">
+                            A comprehensive evaluation system for spiritual growth and self-reflection, 
+                            designed to help individuals understand their spiritual journey and areas for development.
+                        </p>
+                        
+                        <div class="hero-features text-reveal fade-in-right">
+                            <div class="feature-item">
+                                <span class="feature-icon">🧘‍♀️</span>
+                                <span class="feature-text">27 Thoughtful Questions</span>
                             </div>
-                            <div style="display: flex; gap: 4px;">
-                                <div style="width: 12px; height: 2px; background: var(--iridescent-cyan);"></div>
-                                <div style="width: 12px; height: 2px; background: var(--iridescent-purple);"></div>
-                                <div style="width: 12px; height: 2px; background: var(--iridescent-pink);"></div>
-                                <div style="width: 12px; height: 2px; background: var(--iridescent-yellow);"></div>
+                            <div class="feature-item">
+                                <span class="feature-icon">📊</span>
+                                <span class="feature-text">Personalized Insights</span>
                             </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">🌟</span>
+                                <span class="feature-text">Spiritual Growth Path</span>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-cta text-reveal">
+                            <button class="cta-button primary" onclick="scrollToAssessment()">
+                                <span>Begin Your Assessment</span>
+                                <span class="cta-arrow">→</span>
+                            </button>
+                            <button class="cta-button secondary" onclick="scrollToLearnMore()">
+                                <span>Learn More</span>
+                            </button>
                         </div>
                     </div>
                     
-                    <!-- Version indicator -->
-                    <div style="position: absolute; bottom: 20px; right: 20px; font-size: 4rem; font-weight: 900; opacity: 0.1; color: white;">
-                        02
+                    <!-- Live Clock -->
+                    <div class="live-clock text-reveal fade-in-right" id="live-clock">
+                        <div class="clock-label">Current Time</div>
+                        <div class="clock-time">Loading...</div>
+                    </div>
+                    
+                    <!-- Floating decorative elements -->
+                    <div class="hero-decoration left">
+                        <div class="decoration-line"></div>
+                        <div class="decoration-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-decoration right">
+                        <div class="decoration-shape">02</div>
                     </div>
                 </div>
             </section>
